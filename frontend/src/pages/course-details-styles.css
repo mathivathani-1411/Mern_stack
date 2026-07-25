@@ -1,0 +1,44 @@
+/* Course Details Lesson Topics Styles */
+.lesson-topics-preview {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 3px solid #4f46e5;
+}
+
+.topics-preview-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4f46e5;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.topics-preview-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topic-preview-item {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.curriculum-item.quiz-item {
+  border: 2px solid #f59e0b;
+  background: linear-gradient(135deg, #fef3c7 0%, #ffffff 100%);
+}
+
+.quiz-item .lesson-number {
+  background: #f59e0b;
+  color: white;
+}
+
+.quiz-item .topics-preview-label {
+  color: #92400e;
+}
